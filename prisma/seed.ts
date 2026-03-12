@@ -79,3 +79,4 @@ async function seed() {
 }
 
 seed().then(() => prisma.$disconnect());
+//disconnect the connection between project and prisma
